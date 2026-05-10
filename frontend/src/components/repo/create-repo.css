@@ -1,0 +1,230 @@
+/* Create Repository Page */
+.create-repo-page {
+  min-height: calc(100vh - 64px);
+  background-color: var(--github-black);
+  padding: 32px 0;
+}
+
+.create-repo-header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 300;
+  color: var(--github-white);
+  margin: 0 0 8px 0;
+}
+
+.page-subtitle {
+  font-size: 16px;
+  color: var(--github-gray-lighter);
+  margin: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.create-repo-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.create-repo-form {
+  background-color: var(--github-dark);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  padding: 32px;
+}
+
+.form-section {
+  margin-bottom: 32px;
+}
+
+.form-section:last-child {
+  margin-bottom: 0;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--github-white);
+  margin-bottom: 8px;
+}
+
+.required {
+  color: var(--github-red);
+}
+
+.optional {
+  color: var(--github-gray-lighter);
+  font-weight: 400;
+}
+
+.owner-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: var(--github-black);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  width: fit-content;
+}
+
+.owner-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.owner-name {
+  font-size: 14px;
+  color: var(--github-white);
+  font-weight: 500;
+}
+
+.repo-name-input {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.input-help {
+  font-size: 12px;
+  color: var(--github-gray-lighter);
+  margin: 4px 0 0 0;
+}
+
+/* Visibility Section */
+.visibility-section {
+  border-top: 1px solid var(--github-gray);
+  padding-top: 24px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--github-white);
+  margin: 0 0 8px 0;
+}
+
+.section-description {
+  font-size: 14px;
+  color: var(--github-gray-lighter);
+  margin: 0 0 16px 0;
+}
+
+.visibility-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.visibility-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--github-black);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.visibility-option:hover {
+  background-color: var(--github-gray-dark);
+  border-color: var(--github-gray-light);
+}
+
+.visibility-radio {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+}
+
+.visibility-content {
+  flex: 1;
+}
+
+.visibility-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.visibility-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--github-gray-lighter);
+}
+
+.visibility-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--github-white);
+}
+
+.visibility-description {
+  font-size: 14px;
+  color: var(--github-gray-lighter);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Form Actions */
+.form-actions {
+  border-top: 1px solid var(--github-gray);
+  padding-top: 24px;
+  margin-top: 32px;
+}
+
+.error-message {
+  padding: 12px 16px;
+  background-color: rgba(248, 81, 73, 0.1);
+  border: 1px solid rgba(248, 81, 73, 0.4);
+  border-radius: 6px;
+  color: #ff7b72;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .create-repo-page {
+    padding: 16px 0;
+  }
+
+  .create-repo-form {
+    padding: 24px;
+    margin: 0 16px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .visibility-option {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .visibility-radio {
+    align-self: flex-start;
+  }
+}

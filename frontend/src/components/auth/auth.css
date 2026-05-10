@@ -1,0 +1,405 @@
+/* GitHub-like Authentication Pages */
+.auth-page {
+  min-height: 100vh;
+  background-color: var(--github-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--github-dark);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  padding: 32px;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.auth-logo {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+}
+
+.auth-title {
+  font-size: 24px;
+  font-weight: 300;
+  color: var(--github-white);
+  margin: 0 0 8px 0;
+}
+
+.auth-subtitle {
+  color: var(--github-gray-lighter);
+  font-size: 14px;
+  margin: 0;
+}
+
+.auth-form-container {
+  margin-bottom: 24px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--github-white);
+  margin: 0;
+}
+
+.form-input {
+  padding: 8px 12px;
+  background-color: var(--github-black);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  color: var(--github-white);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus {
+  border-color: var(--github-blue);
+  box-shadow: 0 0 0 3px rgba(56, 139, 253, 0.15);
+}
+
+.form-input::placeholder {
+  color: var(--github-gray-lighter);
+}
+
+/* Password Input Styles */
+.password-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-password-link {
+  color: var(--github-blue);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+}
+
+.password-input-container {
+  position: relative;
+}
+
+.password-input {
+  padding-right: 40px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--github-gray-lighter);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.password-toggle:hover {
+  color: var(--github-white);
+  background-color: var(--github-gray-dark);
+}
+
+/* Password Requirements */
+.password-requirements {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.requirement {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--github-gray-lighter);
+  transition: color 0.2s;
+}
+
+.requirement.valid {
+  color: var(--github-green);
+}
+
+.requirement-icon {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+/* Error Message */
+.error-message {
+  padding: 12px;
+  background-color: rgba(248, 81, 73, 0.1);
+  border: 1px solid rgba(248, 81, 73, 0.4);
+  border-radius: 6px;
+  color: #ff7b72;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+/* Auth Submit Button */
+.auth-submit-btn {
+  margin-top: 8px;
+  width: 100% !important;
+  justify-content: center !important;
+}
+
+/* Auth Footer */
+.auth-footer {
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid var(--github-gray);
+}
+
+.auth-footer-text {
+  font-size: 14px;
+  color: var(--github-gray-lighter);
+  margin: 0;
+}
+
+.auth-link {
+  color: var(--github-blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* Auth Terms */
+.auth-terms {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.terms-text {
+  font-size: 12px;
+  color: var(--github-gray-lighter);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.terms-link {
+  color: var(--github-blue);
+  text-decoration: none;
+}
+
+.terms-link:hover {
+  text-decoration: underline;
+}
+
+/* Success State */
+.auth-success {
+  text-align: center;
+  padding: 32px 0;
+}
+
+.success-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--github-green);
+  margin-bottom: 16px;
+}
+
+.success-message {
+  color: var(--github-gray-lighter);
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 16px;
+  }
+
+  .auth-container {
+    padding: 24px;
+  }
+
+  .auth-title {
+    font-size: 20px;
+  }
+}
+
+/* Legacy styles for backward compatibility */
+.login-wrapper {
+  color: #f1f6fd;
+  height: 100vh;
+  width: 100vw;
+  font-family: "Asap", sans-serif;
+  background-color: #0c1116;
+}
+
+.login-logo-container {
+  padding: 40px 0px 20px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-login {
+  width: 48px;
+}
+
+.login-box-wrapper {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-box {
+  padding: 20px 0px;
+  width: 364px;
+  min-height: 300px;
+  border-radius: 10px;
+  background-color: #161a23;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.input {
+  width: 250px;
+  height: 35px;
+  background-color: #0c1116;
+  border-radius: 5px;
+  padding: 0 1rem;
+  border: 0.5px solid #f1f6fd;
+  font-size: 1rem;
+  color: whitesmoke;
+  transition: border-color 0.3s cubic-bezier(0.25, 0.01, 0.25, 1) 0s,
+    color 0.3s cubic-bezier(0.25, 0.01, 0.25, 1) 0s,
+    background 0.2s cubic-bezier(0.25, 0.01, 0.25, 1) 0s;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #f1f6fd;
+  transition: color 0.3s cubic-bezier(0.25, 0.01, 0.25, 1) 0s;
+}
+
+.input:hover,
+.input:focus {
+  border-color: lightblue;
+}
+
+.submit-btn {
+  background-color: #238636;
+  border: none;
+  width: 250px;
+  border-radius: 5px;
+  height: 35px;
+  color: #f1f6fd;
+  font-weight: 700;
+  padding: 0 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #499458;
+  cursor: pointer;
+}
+
+.passkey-signin {
+  border: 0.5px solid #e6e9ed;
+  width: 360px;
+  border-radius: 10px;
+  height: 90px;
+  margin: 10px auto;
+}
+
+.passkey-signin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-direction: column;
+  }
+  
+  .passkey,
+  .signup {
+    color: #2b7df7;
+    cursor: pointer;
+    /* font-size: px; */
+  }
+  
+  .login-btn {
+    width: 250px;
+  }
+  
+  .pass-box {
+    width: 364px;
+    height: auto;
+    border-radius: 10px;
+    padding: 20px 10px;
+    border: 1px solid #3d3d3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .signup-button {
+    width: 250px;
+  }
+  
+  @media screen and (max-width: 400px) {
+    .login-box {
+      width: 200px;
+    }
+  
+    .input {
+      width: 150px;
+    }
+  
+    .login-btn {
+      width: 150px;
+    }
+  
+    .pass-box {
+      width: 200px;
+    }
+  }

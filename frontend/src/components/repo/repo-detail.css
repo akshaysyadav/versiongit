@@ -1,0 +1,543 @@
+/* Repository Detail Page */
+.repo-detail-page {
+  min-height: calc(100vh - 64px);
+  background-color: var(--github-black);
+  padding: 32px 0;
+}
+
+.repo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--github-gray);
+}
+
+.repo-title-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.repo-visibility {
+  display: flex;
+  align-items: center;
+}
+
+.visibility-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.visibility-icon.private {
+  color: var(--github-yellow);
+}
+
+.visibility-icon.public {
+  color: var(--github-green);
+}
+
+.repo-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.repo-owner-link {
+  color: var(--github-blue);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.repo-owner-link:hover {
+  text-decoration: underline;
+}
+
+.repo-separator {
+  color: var(--github-gray-lighter);
+  font-size: 20px;
+}
+
+.repo-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--github-white);
+  margin: 0;
+}
+
+.repo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-outline {
+  color: var(--github-white) !important;
+  border-color: var(--github-gray) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline:hover {
+  background-color: var(--github-gray-dark) !important;
+  border-color: var(--github-gray-light) !important;
+}
+
+.repo-meta {
+  margin-bottom: 24px;
+}
+
+.repo-stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--github-gray-lighter);
+}
+
+.repo-language {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.language-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.repo-stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.repo-updated {
+  color: var(--github-gray-lighter);
+}
+
+.repo-description {
+  margin-bottom: 24px;
+}
+
+.repo-description p {
+  font-size: 16px;
+  color: var(--github-gray-lighter);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Repository Navigation */
+.repo-navigation {
+  margin-bottom: 24px;
+}
+
+.repo-nav-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--github-gray);
+}
+
+.nav-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 0;
+  margin-right: 24px;
+  background: none;
+  border: none;
+  color: var(--github-gray-lighter);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-tab:hover {
+  color: var(--github-white);
+}
+
+.nav-tab.active {
+  color: var(--github-white);
+  border-bottom-color: var(--github-blue);
+}
+
+.tab-count {
+  background-color: var(--github-gray-dark);
+  color: var(--github-gray-lighter);
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Repository Content */
+.repo-content {
+  background-color: var(--github-dark);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+}
+
+/* Code Section */
+.code-section {
+  padding: 0;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--github-gray);
+  background-color: var(--github-black);
+}
+
+.branch-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: var(--github-dark);
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--github-white);
+}
+
+.branch-label {
+  font-weight: 500;
+}
+
+.code-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.code-content {
+  padding: 24px;
+}
+
+.file-tree {
+  min-height: 200px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  font-size: 14px;
+  color: var(--github-white);
+}
+
+.file-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--github-gray-lighter);
+}
+
+.file-name {
+  font-weight: 500;
+}
+
+/* Issues Section */
+.issues-section,
+.pulls-section {
+  padding: 24px;
+}
+
+.issues-header,
+.pulls-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.issues-header h2,
+.pulls-header h2 {
+  font-size: 20px;
+  font-weight: 300;
+  color: var(--github-white);
+  margin: 0;
+}
+
+/* Settings Section */
+.settings-section {
+  padding: 24px;
+}
+
+.settings-section h2 {
+  font-size: 20px;
+  font-weight: 300;
+  color: var(--github-white);
+  margin: 0 0 24px 0;
+}
+
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.setting-group {
+  border-bottom: 1px solid var(--github-gray);
+  padding-bottom: 24px;
+}
+
+.setting-group:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.setting-group h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--github-white);
+  margin: 0 0 8px 0;
+}
+
+.setting-group p {
+  font-size: 14px;
+  color: var(--github-gray-lighter);
+  margin: 0 0 16px 0;
+}
+
+.visibility-setting {
+  display: flex;
+  align-items: center;
+}
+
+.visibility-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.visibility-badge.private {
+  background-color: rgba(202, 138, 4, 0.1);
+  color: var(--github-yellow);
+  border: 1px solid rgba(202, 138, 4, 0.4);
+}
+
+.visibility-badge.public {
+  background-color: rgba(46, 160, 67, 0.1);
+  color: var(--github-green);
+  border: 1px solid rgba(46, 160, 67, 0.4);
+}
+
+/* Empty States */
+.empty-state {
+  text-align: center;
+  padding: 64px 24px;
+  color: var(--github-gray-lighter);
+}
+
+.empty-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--github-gray);
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 20px;
+  font-weight: 300;
+  color: var(--github-white);
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  margin-bottom: 24px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Error State */
+.error-state {
+  text-align: center;
+  padding: 64px 24px;
+  color: var(--github-gray-lighter);
+}
+
+.error-state h1 {
+  font-size: 24px;
+  font-weight: 300;
+  color: var(--github-white);
+  margin-bottom: 16px;
+}
+
+.error-state p {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  padding: 64px;
+  color: var(--github-gray-lighter);
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .repo-detail-page {
+    padding: 16px 0;
+  }
+
+  .repo-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .repo-actions {
+    align-self: flex-end;
+  }
+
+  .repo-nav-tabs {
+    overflow-x: auto;
+  }
+
+  .nav-tab {
+    white-space: nowrap;
+    margin-right: 16px;
+  }
+
+  .code-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .issues-header,
+  .pulls-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+}
+
+/* File Viewer */
+.file-viewer {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 24px;
+}
+
+.commit-list {
+  border-right: 1px solid var(--github-gray);
+  padding: 16px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.commit-list h4 {
+  margin-top: 0;
+  color: var(--github-white);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.commit-item {
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.2s;
+  border: 1px solid transparent;
+}
+
+.commit-item:hover {
+  background-color: var(--github-gray-dark);
+}
+
+.commit-item.selected {
+  background-color: rgba(31, 111, 235, 0.1);
+  border: 1px solid var(--github-blue);
+}
+
+.commit-msg {
+  font-size: 13px;
+  color: var(--github-white);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.commit-date {
+  font-size: 11px;
+  color: var(--github-gray-lighter);
+}
+
+.file-list {
+  padding: 16px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.file-list h4 {
+  margin-top: 0;
+  color: var(--github-white);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.file-link {
+  color: var(--github-blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.file-link:hover {
+  text-decoration: underline;
+}
+
+/* File Preview */
+.file-content-container {
+  border: 1px solid var(--github-gray);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 24px;
+}
+
+.file-content-header {
+  padding: 8px 16px;
+  background-color: #161b22;
+  border-bottom: 1px solid var(--github-gray);
+  font-size: 13px;
+  color: var(--github-gray-lighter);
+  font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+}
+
+.file-content {
+  margin: 0 !important;
+  padding: 16px !important;
+  background-color: #0d1117 !important;
+  color: #c9d1d9 !important;
+  font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  overflow-x: auto !important;
+  white-space: pre !important;
+}
+
+.file-item:hover {
+  background-color: rgba(139, 148, 158, 0.1);
+  cursor: pointer;
+}
+
+.file-name:hover {
+  color: var(--github-blue);
+  text-decoration: underline;
+}

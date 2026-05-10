@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gh-bg: #0d1117;
+  --color-gh-border: #30363d;
+  --color-gh-text: #c9d1d9;
+  --color-gh-text-muted: #8b949e;
+  --color-gh-blue: #58a6ff;
+  --color-gh-btn: #21262d;
+  --color-gh-btn-hover: #30363d;
+  --color-gh-input: #0d1117;
+  --color-gh-input-border: #30363d;
+  --color-gh-canvas: #161b22;
+  --color-gh-header: #161b22;
+  --color-gh-green: #238636;
+  --color-gh-green-hover: #2ea043;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-gh-bg);
+    color: var(--color-gh-text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+}
