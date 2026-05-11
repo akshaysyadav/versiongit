@@ -73,7 +73,6 @@
 | Primer React | UI Components |
 | Framer Motion | Animations |
 | Axios | API Calls |
-| Socket.io-client | Real-time Communication |
 
 ---
 
