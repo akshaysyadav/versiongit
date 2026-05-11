@@ -1,111 +1,329 @@
 # VersionGit 🚀
 
-**VersionGit** is a powerful, lightweight, and custom-built Version Control System (VCS) designed to simplify collaboration and code management. It combines a robust Command Line Interface (CLI) for local operations with a modern, high-performance web dashboard for visual repository management.
+<div align="center">
+
+### A Modern Custom Version Control System with CLI + Web Dashboard
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React%20%2B%20Vite-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database-MongoDB-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Storage-AWS%20S3-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Auth-JWT-red?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <strong>VersionGit</strong> is a lightweight and developer-friendly Version Control System (VCS) built from scratch with a custom CLI engine, AWS S3 remote storage, and a modern GitHub-inspired dashboard.
+</p>
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+# 🌐 Live Demo
 
-### **Frontend**
-- **Framework**: [React 18](https://reactjs.org/) with [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) (Next-gen utility-first CSS)
-- **UI Components**: [Primer React](https://primer.style/react/) (GitHub's official design system)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Data Fetching**: [Axios](https://axios-http.com/)
-- **Real-time**: [Socket.io-client](https://socket.io/)
+### 🔗 Frontend
+👉 https://versiongit-1.onrender.com
 
-### **Backend**
-- **Runtime**: [Node.js](https://nodejs.org/)
-- **Framework**: [Express.js](https://expressjs.com/)
-- **Database**: [MongoDB](https://www.mongodb.com/) with [Mongoose](https://mongoosejs.com/)
-- **Storage**: [AWS S3](https://aws.amazon.com/s3/) (for remote repository snapshots)
-- **Authentication**: JWT (JSON Web Tokens) & Bcrypt
-- **CLI Engine**: [Yargs](https://yargs.js.org/)
+### 🔗 Backend API
+👉 https://versiongit-1.onrender.com
 
 ---
 
-## 💡 Problem it Solves
-Traditional version control can be overwhelming for beginners or overkill for specific internal workflows. **VersionGit** bridges this gap by providing:
-1. **Simplified VCS Logic**: A custom implementation of `init`, `add`, and `commit` that focuses on the essentials.
-2. **Seamless Cloud Sync**: Integrated `push` and `pull` commands that sync directly to AWS S3, removing the need for complex server setups.
-3. **Unified Dashboard**: A beautiful web interface to track issues, view contribution heatmaps, and manage repositories visually.
-4. **Real-time Collaboration**: Built-in real-time updates via WebSockets for team interactions.
+# 📸 Features
+
+## ⚡ Core Version Control Features
+- Initialize repositories locally
+- Stage files before commit
+- Create commit snapshots
+- Revert to previous commits
+- Push repositories to cloud storage
+- Pull latest repository state
+- Custom `.mygit` repository engine
 
 ---
 
-## ⚙️ How it Works
-
-### **1. Local Versioning (The `.mygit` Engine)**
-When you initialize a repository locally, VersionGit creates a hidden `.mygit` directory. This directory acts as your local database:
-- **Staging Area**: Files are tracked in a `staging` folder before being committed.
-- **Commit History**: Every commit creates a unique snapshot stored locally in the `commits` directory.
-
-### **2. Remote Synchronization**
-- **Push**: When you run `push`, VersionGit packages your latest commits and uploads them to an AWS S3 bucket linked to your account.
-- **Pull**: Fetches the latest snapshots from S3 and synchronizes your local workspace.
-
-### **3. Web Dashboard**
-The frontend communicates with the Node.js backend to provide:
-- **Repository Insights**: View file structures and commit histories.
-- **Issue Tracking**: Create, manage, and resolve project-specific issues.
-- **Contribution Graph**: A GitHub-style heatmap to track your activity.
+## ☁️ Cloud Synchronization
+- AWS S3 integration for repository backup
+- Remote repository storage
+- Snapshot-based synchronization
+- Lightweight push/pull mechanism
 
 ---
 
-## 🚀 Getting Started
-
-### **Prerequisites**
-- Node.js (v16+)
-- MongoDB Atlas or local instance
-- AWS Account (S3 Bucket access)
-
-### **Installation**
-
-1. **Clone the repository**:
-   ```bash
-   git clone <your-repo-url>
-   cd versiongit
-   ```
-
-2. **Setup Backend**:
-   ```bash
-   cd backend
-   npm install
-   # Create a .env file based on the provided sample
-   npm start
-   ```
-
-3. **Setup Frontend**:
-   ```bash
-   cd ../frontend
-   npm install
-   npm run dev
-   ```
+## 🎨 Modern Web Dashboard
+- GitHub-inspired UI
+- Dark mode premium interface
+- Repository management system
+- Contribution heatmap
+- Issue tracking system
+- Real-time updates using Socket.io
+- Responsive design for all devices
 
 ---
 
-## 💻 CLI Commands
+# 🛠️ Tech Stack
 
-The `backend/index.js` serves as the CLI entry point. You can run these commands from the terminal:
+## Frontend
+| Technology | Usage |
+|---|---|
+| React 18 | Frontend Framework |
+| Vite | Fast Build Tool |
+| Tailwind CSS v4 | Styling |
+| Primer React | UI Components |
+| Framer Motion | Animations |
+| Axios | API Calls |
+| Socket.io-client | Real-time Communication |
+
+---
+
+## Backend
+| Technology | Usage |
+|---|---|
+| Node.js | Runtime Environment |
+| Express.js | Backend Framework |
+| MongoDB + Mongoose | Database |
+| AWS S3 | Remote Repository Storage |
+| JWT | Authentication |
+| Bcrypt | Password Hashing |
+| Yargs | CLI Engine |
+
+---
+
+# 💡 Problem Statement
+
+Traditional version control systems can feel complicated for beginners and heavy for smaller workflows.
+
+**VersionGit** solves this by:
+- Simplifying core version control concepts
+- Providing easy-to-understand CLI commands
+- Offering cloud sync without complex setup
+- Combining CLI power with a visual dashboard
+- Enabling collaboration with real-time updates
+
+---
+
+# ⚙️ System Architecture
+
+```text
+             ┌───────────────────┐
+             │   Local Machine   │
+             │   VersionGit CLI  │
+             └─────────┬─────────┘
+                       │
+                       ▼
+             ┌───────────────────┐
+             │   Node.js Server  │
+             │   Express API     │
+             └─────────┬─────────┘
+                       │
+         ┌─────────────┴─────────────┐
+         ▼                           ▼
+ ┌───────────────┐          ┌────────────────┐
+ │   MongoDB     │          │    AWS S3      │
+ │ User & Repo   │          │ Repo Snapshots │
+ └───────────────┘          └────────────────┘
+```
+
+---
+
+# 🧠 How VersionGit Works
+
+## 1️⃣ Repository Initialization
+```bash
+node index.js init <repoID>
+```
+
+Creates a hidden `.mygit` directory that stores:
+- staged files
+- commit snapshots
+- metadata
+
+---
+
+## 2️⃣ Staging Files
+```bash
+node index.js add <file>
+```
+
+Moves files into the staging area before commit.
+
+---
+
+## 3️⃣ Commit Changes
+```bash
+node index.js commit "message"
+```
+
+Creates a snapshot of staged files.
+
+---
+
+## 4️⃣ Push to Cloud
+```bash
+node index.js push
+```
+
+Uploads repository snapshots to AWS S3.
+
+---
+
+## 5️⃣ Pull Latest Changes
+```bash
+node index.js pull
+```
+
+Downloads latest repository state from remote storage.
+
+---
+
+# 🚀 Installation Guide
+
+# 📦 Clone Repository
+
+```bash
+git clone <your-repository-url>
+cd versiongit
+```
+
+---
+
+# 🔧 Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+## Create `.env` file
+
+```env
+PORT=3000
+MONGO_URI=your_mongodb_connection
+JWT_SECRET=your_secret_key
+
+AWS_ACCESS_KEY_ID=your_aws_key
+AWS_SECRET_ACCESS_KEY=your_aws_secret
+AWS_BUCKET_NAME=your_bucket_name
+AWS_REGION=your_region
+```
+
+## Start Backend
+
+```bash
+npm start
+```
+
+---
+
+# 💻 Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+# 📂 Project Structure
+
+```text
+versiongit/
+│
+├── frontend/
+│   ├── src/
+│   ├── components/
+│   ├── pages/
+│   └── context/
+│
+├── backend/
+│   ├── controllers/
+│   ├── routes/
+│   ├── models/
+│   ├── middleware/
+│   ├── services/
+│   └── index.js
+│
+└── README.md
+```
+
+---
+
+# 💻 CLI Commands
 
 | Command | Description |
-| :--- | :--- |
-| `node index.js init <repoID>` | Initialize a new local repository |
-| `node index.js add <file>` | Add a file to the staging area |
-| `node index.js commit <message>` | Commit staged changes with a message |
-| `node index.js push` | Push local commits to S3 |
-| `node index.js pull` | Pull latest snapshots from S3 |
-| `node index.js revert <commitID>` | Revert to a specific commit state |
+|---|---|
+| `node index.js init <repoID>` | Initialize repository |
+| `node index.js add <file>` | Add file to staging |
+| `node index.js commit <message>` | Commit changes |
+| `node index.js push` | Push to cloud |
+| `node index.js pull` | Pull latest changes |
+| `node index.js revert <commitID>` | Revert repository |
 
 ---
 
-## 🛡️ Security
-- **Helmet**: Secured HTTP headers.
-- **Rate Limiting**: Protection against brute-force attacks on the API.
-- **Bcrypt**: Industrial-strength password hashing.
-- **JWT**: Stateless authentication for all API endpoints.
+# 🔐 Security Features
+
+- JWT Authentication
+- Password Hashing using Bcrypt
+- Helmet Security Middleware
+- API Rate Limiting
+- Secure REST APIs
+- Protected Routes
 
 ---
 
-## 🎨 Design Philosophy
-VersionGit follows a **Dark Mode First** aesthetic, utilizing the **Primer Design System** to ensure a familiar yet premium experience for developers. Micro-animations powered by **Framer Motion** provide subtle feedback for a "live" interface feeling.
+# 🎨 UI/UX Design
+
+VersionGit follows:
+- 🌑 Dark Mode First Design
+- ⚡ Smooth Animations
+- 📱 Fully Responsive Layout
+- 🎯 GitHub-inspired Interface
+- 🧩 Modular Component Structure
+
+---
+
+# 📈 Future Improvements
+
+- Branching System
+- Merge Conflict Resolution
+- Repository Forking
+- Team Collaboration
+- Commit Diff Viewer
+- Pull Requests
+- CI/CD Integration
+- Docker Deployment
+
+---
+
+# 👨‍💻 Author
+
+## Akshay Yadav
+
+Built with ❤️ using MERN Stack, AWS, and Custom VCS Logic.
+
+---
+
+# ⭐ Support
+
+If you like this project:
+
+🌟 Star the repository  
+🍴 Fork the project  
+🛠️ Contribute to VersionGit
+
+---
+
+# 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+<div align="center">
+
+### 🚀 VersionGit — Simplifying Version Control for Everyone
+
+</div>
